@@ -1,18 +1,5 @@
-# --- Binários e Objetos ---
+build/
+*.bin
+*.img
 *.o
-*.kernel
-*.iso
-
-# --- Diretórios de Build e Staging ---
-isodir/
-
-# --- Logs e Contexto ---
-qemu.log
 context.txt
-
-# --- Arquivos de Backup ou Editores ---
-*~
-*.swp
-.vscode/
-.idea/
-.DS_Store
